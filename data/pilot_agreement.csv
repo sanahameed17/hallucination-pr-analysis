@@ -1,0 +1,67 @@
+pr_id,coder1_label,coder2_label,agreement,final_label
+PR1,0,0,1,0
+PR2,0,0,1,0
+PR3,0,0,1,0
+PR4,0,0,1,0
+PR5,1,0,0,1
+PR6,1,0,0,1
+PR7,0,1,0,0
+PR8,0,0,1,0
+PR9,1,1,1,1
+PR10,1,1,1,1
+PR11,0,0,1,0
+PR12,0,0,1,0
+PR13,0,0,1,0
+PR14,0,0,1,0
+PR15,0,0,1,0
+PR16,1,1,1,1
+PR17,0,0,1,0
+PR18,1,1,1,1
+PR19,0,0,1,0
+PR20,0,0,1,0
+PR21,0,0,1,0
+PR22,1,0,0,1
+PR23,0,0,1,0
+PR24,0,0,1,0
+PR25,0,1,0,0
+PR26,1,1,1,1
+PR27,0,0,1,0
+PR28,0,0,1,0
+PR29,1,1,1,1
+PR30,0,0,1,0
+PR31,0,0,1,0
+PR32,0,0,1,0
+PR33,0,0,1,0
+PR34,0,0,1,0
+PR35,0,0,1,0
+PR36,1,0,0,1
+PR37,1,1,1,1
+PR38,0,0,1,0
+PR39,0,0,1,0
+PR40,0,0,1,0
+PR41,0,0,1,0
+PR42,0,0,1,0
+PR43,0,0,1,0
+PR44,0,0,1,0
+PR45,0,,,0
+PR46,0,0,1,0
+PR47,0,0,1,0
+PR48,0,0,1,0
+PR49,0,0,1,0
+PR50,1,0,0,1
+
+Inter-rater agreement (pilot study)
+measure,value,note
+Coded PRs,49,Pilot sample of 50 PRs; one PR without a label from the second coder is not counted
+Both coders = 1 (Hallucinated),7,
+"First = 1, Second = 0",5,
+"First = 0, Second = 1",2,
+Both coders = 0 (Non-Hallucinated),35,
+Observed agreement (Po),0.857,
+Expected agreement by chance (Pe),0.661,
+Cohen's kappa,0.578,Moderate agreement (Landis & Koch 1977: 0.41-0.60)
+Standard error of kappa (approx.),0.148,
+95% CI lower,0.289,
+95% CI upper,0.867,
+PABAK (prevalence-adjusted kappa),0.714,"Hallucinated cases are rare, which lowers kappa; PABAK shown for reference"
+Disagreements (resolved by discussion),7,"PR5, PR6, PR7, PR22, PR25, PR36, PR50"
