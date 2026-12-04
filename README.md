@@ -32,7 +32,7 @@ This file contains the size measures of each pull request (number of commits, li
 
 ## 5. data/pilot_agreement.csv
 
-This file contains the labels independently assigned by two coders to the 50 pull requests of the pilot sample, which were used to compute the inter-rater agreement (Cohen's kappa = 0.58 on 49 pull requests; PABAK = 0.71). The disagreements were resolved through discussion, and the `final_label` column gives the agreed label for each pull request, which is the label used in `data/annotations.csv`.
+This file contains the labels independently assigned by two coders to the 50 pull requests of the pilot sample, which were used to compute the inter-rater agreement (Cohen's kappa = 0.58 on 49 pull requests; PABAK = 0.71). Labels are coded as 1 (Hallucinated) and 0 (Non-Hallucinated); disagreements were resolved through discussion, and `final_label` gives the agreed label. The disagreements were resolved through discussion, and the `final_label` column gives the agreed label for each pull request, which is the label used in `data/annotations.csv`.
 
 ## 6. scripts/ and results/
 
