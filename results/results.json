@@ -37,6 +37,12 @@
   }
  },
  "table1_total_instances": 537,
+ "rq1_by_agent_assumptions": {
+  "cells_expected_below_5": 2,
+  "cells": 10,
+  "min_expected": 3.22,
+  "monte_carlo_p": 9.99990000099999e-06
+ },
  "rq1_by_agent": {
   "chi2": 59.02,
   "dof": 4,
@@ -69,6 +75,12 @@
     "pct": 35.8
    }
   }
+ },
+ "rq1_by_task_assumptions": {
+  "cells_expected_below_5": 4,
+  "cells": 20,
+  "min_expected": 2.82,
+  "monte_carlo_p": 0.00022999770002299976
  },
  "rq1_by_task": {
   "chi2": 30.51,
@@ -135,14 +147,14 @@
  "rq1_subtypes": {
   "C1": 147,
   "C2": 24,
-  "C3": 93,
-  "C4": 45,
-  "K1": 55,
+  "C3": 94,
+  "C4": 44,
+  "K1": 54,
   "K2": 8,
-  "K3": 112,
+  "K3": 113,
   "K4": 21,
-  "R1": 14,
-  "R2": 18
+  "R1": 17,
+  "R2": 15
  },
  "rq1_prs_with_C1_or_C2": 171,
  "rq2_outcomes": {
