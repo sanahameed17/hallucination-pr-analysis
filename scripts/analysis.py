@@ -230,8 +230,8 @@ def main():
     first = collections.Counter(r['present_in_first_agent_version'] for r in H)
     res['rq4_first_version'] = dict(first)
     res['rq4_first_version_pct'] = round(100 * first['Yes'] / len(H), 1)
-    res['rq4_by_initial_type'] = {t: {'present': sum(t in r['rq2_initial_type'] and r['present_in_first_agent_version'] == 'Yes' for r in H),
-                                      'n': sum(t in r['rq2_initial_type'] for r in H)} for t in TYPES}
+    res['rq4_by_category'] = {t: {'present': sum(t in r['hallucination_types'] and r['present_in_first_agent_version'] == 'Yes' for r in H),
+                                      'n': sum(t in r['hallucination_types'] for r in H)} for t in TYPES}
 
     (ROOT / 'results').mkdir(exist_ok=True)
     json.dump(res, open(ROOT / 'results' / 'results.json', 'w'), indent=1, default=float)
