@@ -48,8 +48,8 @@ python scripts/figures.py
 
 ```bibtex
 @article{sanahameed2026dataset,
-  author = {Hameed, Sana and Li, Ruiyin and Liang, Peng and Tahir, Amjed and Shahin, Mojtaba and Li, Zengyang and Khan, Arif Ali},
-  title = {An Empirical Study of Hallucination Behaviors in LLM-based Agent-Authored Pull Requests},
+  author = {Hameed, Sana and Li, Ruiyin and Liang, Peng and Rehman, Asad Ur and Tahir, Amjed and Shahin, Mojtaba and Li, Zengyang and Khan, Arif Ali},
+  title = {An Empirical Study of Hallucination Behaviors in AI Coding Agent-Authored Pull Requests},
   journal={arXiv preprint arXiv:xxxx.xxxxx},
   year = {2026},
 }
