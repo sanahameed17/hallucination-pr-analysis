@@ -439,18 +439,18 @@
   "Not determinable": 1
  },
  "rq4_first_version_pct": 95.6,
- "rq4_by_initial_type": {
+ "rq4_by_category": {
   "Requirement-Conflicting": {
-   "present": 30,
-   "n": 31
+   "present": 31,
+   "n": 32
   },
   "Knowledge-Related": {
-   "present": 186,
-   "n": 194
+   "present": 188,
+   "n": 196
   },
   "Code-Inconsistency": {
-   "present": 294,
-   "n": 306
+   "present": 297,
+   "n": 309
   }
  }
 }
