@@ -39,7 +39,7 @@ This file contains the labels independently assigned by two coders to the 50 pul
 `scripts/analysis.py` reproduces all results reported in the paper for RQ1–RQ4 and the pilot agreement, and writes them to `results/results.json`. `scripts/figures.py` regenerates the data figures of the paper. To run them:
 
 ```
-pip install numpy scipy matplotlib
+pip install numpy==2.5.3 scipy==1.18.1 matplotlib==3.11.2
 python scripts/analysis.py
 python scripts/figures.py
 ```
