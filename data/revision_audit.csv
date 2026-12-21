@@ -106,7 +106,7 @@ PR312,1,A,Single agent version (no later agent revision),Yes
 PR321,2,A,Single agent version (no later agent revision),Yes
 PR324,2,A,Single agent version (no later agent revision),Yes
 PR326,3,T,Transformed into another category,Yes
-PR327,4,U,First version not determinable,Not determinable
+PR327,4,F,Introduced in a later agent commit,No
 PR328,5,F,Introduced in a later agent commit,No
 PR332,1,A,Single agent version (no later agent revision),Yes
 PR335,1,A,Single agent version (no later agent revision),Yes
