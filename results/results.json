@@ -168,9 +168,8 @@
   "C (Later commits did not touch the hallucinated artifact)": 15,
   "D (Corrected by the agent)": 5,
   "E (Fixed or changed only by the repository owner)": 6,
-  "F (Introduced in a later agent commit)": 18,
-  "T (Transformed into another category)": 5,
-  "U (First version not determinable)": 1
+  "F (Introduced in a later agent commit)": 19,
+  "T (Transformed into another category)": 5
  },
  "rq3_all": {
   "n": 1065,
@@ -435,8 +434,7 @@
  },
  "rq4_first_version": {
   "Yes": 410,
-  "No": 18,
-  "Not determinable": 1
+  "No": 19
  },
  "rq4_first_version_pct": 95.6,
  "rq4_by_category": {
