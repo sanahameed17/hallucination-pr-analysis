@@ -44,7 +44,7 @@ python scripts/analysis.py
 python scripts/figures.py
 ```
 
-## 📝 Citation
+## Citation
 
 ```bibtex
 @article{sanahameed2026dataset,
